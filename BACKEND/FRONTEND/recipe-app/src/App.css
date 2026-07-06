@@ -1,0 +1,157 @@
+html, body, #root {
+  width: 100%;
+ 
+  font-family: "Liter", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home{
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+ 
+}
+
+.left h1{
+  font-size: 40px;
+  font-weight: bold;
+  margin-top: 15px;
+  color: #ff9560;
+}
+
+.left p{
+  color: #878787;
+ width: 60%;
+  font-size: 22px;
+}
+ button{
+  background-color: #ff9560;
+  color: white;
+  border: none;
+  outline: none;
+  padding: 10px 20px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+button:hover{
+  background-color: #bb4a12;
+ 
+}
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:15px;
+}
+.navbar .logo img{
+  width: 150px;
+  height: 150px;
+}
+.navbar ul{
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  margin-right: 25px;
+
+}
+.navbar ul li{
+  font-size: 20px;
+  padding: 10px;
+  transition: all 0.5s ease;
+}
+.navbar ul li a{
+  color: #bb4a12;
+  text-decoration: none;
+  font-weight:500;
+  transition: all 0.5s ease;
+}
+.navbar ul li:hover{
+  background-color: #e08a5f;
+  border-radius: 7px;
+}
+.navbar ul li a:hover{
+  color: #e6e6e6;
+  
+}
+.recipes-container{
+  padding: 2rem;
+  background:#ffe0bf;;
+  min-height: 100vh;
+}
+.recipes-container h2{
+  color: rgb(20, 19, 19);
+}
+.cards-wrapper{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+
+}
+
+.recipe-card{
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  width: 350px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2 ease;
+  cursor: pointer;
+  position: relative;
+}
+.recipe-card:hover{
+   transform:translateY(-5px);
+   background-color: #ffbe81;
+   color:white;
+}
+.recipe-card h4{
+  margin-bottom: 0.5rem;
+  color: #ff6347;
+  
+}
+.recipe-card .icons{
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color:#ff9560;
+  font-size: 24px;
+  cursor: pointer;
+  
+}
+.icons-down{
+  padding: 5px;
+}
+.icon{
+  color: #cf4303;
+  font-size: 20px;
+}
+.recipe-card h4:hover{
+  margin-bottom: 0.5rem;
+  color: #0c0504;
+  
+}
+.recipe-card p ,
+.recipe-card small{
+  margin:0.2rem 0;
+}
+.modal-content{
+  border:none !important;
+  
+}
+.modal-header{
+  border:none !important;
+
+}
+.error{
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+}
+.success{
+  color: green;
+  font-size: 14px;
+  margin-top: 10px;
+}
